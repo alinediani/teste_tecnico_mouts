@@ -1,0 +1,41 @@
+# Build outputs
+bin/
+obj/
+
+# User-specific files
+*.user
+*.suo
+.vs/
+*.lscache
+
+# Rider
+.idea/
+
+# VS Code
+.vscode/
+
+# NuGet
+*.nupkg
+.nuget/
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+appsettings.Local.json
+appsettings.*.Local.json
+
+# Test results
+TestResults/
+coverage/
+
+# Project context files
+.claude/
+CLAUDE.md
+resume.md
+resume.xml
